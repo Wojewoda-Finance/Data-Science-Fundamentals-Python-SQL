@@ -22,5 +22,7 @@ Start Date: 2026-10-07
 2026-12-3 back from a break resulting from starting both studies and work simultaneously
 
 - Introduction to python
-- Tuples, List, dictionaries 
+- Tuples, List, dictionaries
+- Branches (IF, ELIF, ELSE, OR, AND)
+  
 
