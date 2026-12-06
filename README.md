@@ -24,6 +24,6 @@ Start Date: 2026-10-07
 - Introduction to python
 - Tuples, List, dictionaries
 - Branches (IF, ELIF, ELSE, OR, AND)
-- Loops (FOR, WHILE)
+- Loops (FOR, WHILE, RANGE)
   
 
