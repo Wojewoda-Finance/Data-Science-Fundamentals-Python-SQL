@@ -5,7 +5,7 @@ Start Date: 2026-10-07
 
 ## Course Notes 
 
-### IBM Tools for Data Science — Notes (2026-10-16)
+## IBM Tools for Data Science — Notes (2026-10-16)
 **Completed:** 2026-10-16
 
 #### Key Takeaways:
@@ -16,9 +16,9 @@ Start Date: 2026-10-07
 - **Machine Learning:** Introduction to supervised learning (classification and regression), unsupervised learning, and reinforcement learning.
 - **Git and GitHub:** Basic concepts of repositories, commits, cloning, forks, and pull requests.
 
-### Python for Data Science & AI: Hands-On Development (Course no.2) 
+## Python for Data Science & AI: Hands-On Development (Course no.2) 
 
-## Notes:
+### Notes:
 2026-12-3 back from a break resulting from starting both studies and work simultaneously
 
 - Introduction to python
