@@ -33,8 +33,8 @@ Start Date: 2026-10-07
 - file.seek(10)  # Move to the 11th byte (0-based index)
 - characters = file.read(5)  # Read the next 5 characters
 ```python
-**Pandas**:
-- **df = pd.read_csv('your_file.csv')**  # To read a  CSV (Comma-Separated Values) file in python we can use the pd.read_csv() function
+Pandas:
+- df = pd.read_csv('your_file.csv')  # To read a  CSV (Comma-Separated Values) file in python we can use the pd.read_csv() function
 - print(s[2])  # Access the element with label 2
 - print(s.iloc[3]) # Access the element at position 3
 - print(s[1:4])   # Access a range of elements by label
