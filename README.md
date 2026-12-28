@@ -9,13 +9,14 @@ Start Date: 2026-10-07
 **Completed:** 2026-10-16
 
 #### Key Takeaways:
+```python
 - **Python:** Basic arithmetic operations and the use of code cells.
 - **Jupyter Notebook:** Environment for combining code, text, and execution results.
 - Difference between code cells and Markdown cells
 - **Markdown:** Basic syntax for headings, lists, and tables.
 - **Machine Learning:** Introduction to supervised learning (classification and regression), unsupervised learning, and reinforcement learning.
 - **Git and GitHub:** Basic concepts of repositories, commits, cloning, forks, and pull requests.
-
+```
 ## Python for Data Science & AI: Hands-On Development (Course no.2) 
 
 ### Notes:
@@ -33,7 +34,7 @@ Start Date: 2026-10-07
 - file.close() # Close the file
 - file.seek(10)  # Move to the 11th byte (0-based index)
 - characters = file.read(5)  # Read the next 5 characters
-
+```python
 **Pandas**:
 - **df = pd.read_csv('your_file.csv')**  # To read a  CSV (Comma-Separated Values) file in python we can use the pd.read_csv() function
 - **print(s[2])**  # Access the element with label 2
@@ -53,3 +54,4 @@ Start Date: 2026-10-07
 - **print(df.loc[1])**    # Access the second row by label
 - **print(df[['Name', 'Age']])**  # Select specific columns
 - **print(df[1:3])**             # Select specific rows
+```
