@@ -9,14 +9,12 @@ Start Date: 2026-10-07
 **Completed:** 2026-10-16
 
 #### Key Takeaways:
-```python
 - **Python:** Basic arithmetic operations and the use of code cells.
 - **Jupyter Notebook:** Environment for combining code, text, and execution results.
 - Difference between code cells and Markdown cells
 - **Markdown:** Basic syntax for headings, lists, and tables.
 - **Machine Learning:** Introduction to supervised learning (classification and regression), unsupervised learning, and reinforcement learning.
 - **Git and GitHub:** Basic concepts of repositories, commits, cloning, forks, and pull requests.
-```
 ## Python for Data Science & AI: Hands-On Development (Course no.2) 
 
 ### Notes:
