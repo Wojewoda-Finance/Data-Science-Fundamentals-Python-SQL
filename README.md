@@ -35,21 +35,21 @@ Start Date: 2026-10-07
 ```python
 **Pandas**:
 - **df = pd.read_csv('your_file.csv')**  # To read a  CSV (Comma-Separated Values) file in python we can use the pd.read_csv() function
-- **print(s[2])**  # Access the element with label 2
-- **print(s.iloc[3])** # Access the element at position 3
-- **print(s[1:4])**   # Access a range of elements by label
-- **values:** Returns the Series data as a NumPy array.
-- **index:** Returns the index (labels) of the Series.
-- **shape:** Returns a tuple representing the dimensions of the Series.
-- **size:** Returns the number of elements in the Series.
-- **mean(), sum(), min(), max():** Calculate summary statistics of the data.
-- **unique(), nunique():** Get unique values or the number of unique values.
-- **sort_values(), sort_index():** Sort the Series by values or index labels.
-- **isnull(), notnull():** Check for missing (NaN) or non-missing values.
-- **apply():** Apply a custom function to each element of the Series.
-- **print(df['Name'])**  # Access the 'Name' column
-- **print(df.iloc[2])**   # Access the third row by position
-- **print(df.loc[1])**    # Access the second row by label
-- **print(df[['Name', 'Age']])**  # Select specific columns
-- **print(df[1:3])**             # Select specific rows
+- print(s[2])  # Access the element with label 2
+- print(s.iloc[3]) # Access the element at position 3
+- print(s[1:4])   # Access a range of elements by label
+- values: Returns the Series data as a NumPy array.
+- index: Returns the index (labels) of the Series.
+- shape: Returns a tuple representing the dimensions of the Series.
+- size: Returns the number of elements in the Series.
+- mean(), sum(), min(), max(): Calculate summary statistics of the data.
+- unique(), nunique(): Get unique values or the number of unique values.
+- sort_values(), sort_index(): Sort the Series by values or index labels.
+- isnull(), notnull(): Check for missing (NaN) or non-missing values.
+- apply(): Apply a custom function to each element of the Series.
+- print(df['Name'])  # Access the 'Name' column
+- print(df.iloc[2])   # Access the third row by position
+- print(df.loc[1])    # Access the second row by label
+- print(df[['Name', 'Age']])  # Select specific columns
+- print(df[1:3])             # Select specific rows
 ```
