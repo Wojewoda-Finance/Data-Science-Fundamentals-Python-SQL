@@ -38,7 +38,7 @@ Start Date: 2026-10-07
 - **df = pd.read_csv('your_file.csv')**  # To read a  CSV (Comma-Separated Values) file in python we can use the pd.read_csv() function
 - **print(s[2])**  # Access the element with label 2
 - **print(s.iloc[3])** # Access the element at position 3
-- ** print(s[1:4])**   # Access a range of elements by label
+- **print(s[1:4])**   # Access a range of elements by label
 - **values:** Returns the Series data as a NumPy array.
 - **index:** Returns the index (labels) of the Series.
 - **shape:** Returns a tuple representing the dimensions of the Series.
