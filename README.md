@@ -48,3 +48,8 @@ Start Date: 2026-10-07
 - **sort_values(), sort_index():** Sort the Series by values or index labels.
 - **isnull(), notnull():** Check for missing (NaN) or non-missing values.
 - **apply():** Apply a custom function to each element of the Series.
+- **print(df['Name'])**  # Access the 'Name' column
+- **print(df.iloc[2])**   # Access the third row by position
+- **print(df.loc[1])**    # Access the second row by label
+- **print(df[['Name', 'Age']])**  # Select specific columns
+- **print(df[1:3])**             # Select specific rows
