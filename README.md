@@ -53,3 +53,21 @@ Pandas:
 - print(df[['Name', 'Age']])  # Select specific columns
 - print(df[1:3])             # Select specific rows
 ```
+**Numpy** (Numerical Python):
+```python
+- pip install numpy #install numpy
+- import numpy as np #import numpy
+- np.array() # creating  array
+- # Array attributes
+- print(arr_2d.ndim)  # ndim : Represents the number of dimensions or "rank" of the array.
+- print(arr_2d.shape)  # shape : Returns a tuple indicating the number of rows and columns in the array.
+- print(arr_2d.size) # size: Provides the total number of elements in the array.
+- total = np.sum(arr)  #Sum and Mean
+- average = np.mean(arr)
+- max_val = np.max(arr) #Maximum and Minimum Values
+- min_val = np.min(arr) 
+- reshaped_arr = arr.reshape(2, 3) #Reshaping
+- transposed_arr = arr.T #Transposition
+- result = np.dot(matrix1, matrix2) #Matrix Multiplication
+```
+ 
